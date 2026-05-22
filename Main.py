@@ -6,7 +6,7 @@ from telegram import Bot
 # Production Authenticated Telegram Node
 TOKEN = "8853381966:AAHxeJqw1wMb3FArejc7DJrSpu9SZa5ubE4"
 FREE_CHANNEL = "@bythron_alpha_signals_free"
-VIP_CHANNEL = "@yourvipchannel"  # Update with your VIP channel handle
+VIP_CHANNEL = "@bythron_alpha_signals_vip"  # Update with your VIP channel handle
 
 app = FastAPI()
 bot = Bot(token=TOKEN)
@@ -20,7 +20,7 @@ except RuntimeError:
 
 @app.get("/")
 def home():
-    return {"status": "Bythron Alpha Automation Engine Online"}
+    return {"status": "Bythron Options Academy"}
 
 @app.post("/tradingview-webhook")
 async def receive_webhook(request: Request):
